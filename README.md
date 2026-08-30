@@ -1,3 +1,5 @@
+
+
 AVQueuePlayerDemo
 =================
 
@@ -78,7 +80,7 @@ AVFoundation.framework for AVQueuePlayer
 [player play];
 ```
 
-###4. sync UI (ex: slider, lablel for current time, label for duration)
+###4. sync UI (ex: slider, label for current time, label for duration)
 兩種不同狀況，第一種事針對影片與影片間切換後的sync，第二種是針對影片播放過程中的sync
 (1)對每一個avplayeritem設定notification 
 
@@ -278,4 +280,3 @@ Class playingInfoCenter = NSClassFromString(@"MPNowPlayingInfoCenter");
 if (playingInfoCenter) {
 }
 ```
-
